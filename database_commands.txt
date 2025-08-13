@@ -1,0 +1,38 @@
+-- Database Setup Commands for php-task1
+
+-- 1. Create Database
+CREATE DATABASE php-task1;
+
+-- 2. Use Database
+USE php-task1;
+
+-- 3. Create Students Table
+CREATE TABLE students (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(50),
+    registration_number VARCHAR(15) NOT NULL UNIQUE,
+    age INT(11),
+    email VARCHAR(50) UNIQUE,
+    phone VARCHAR(10) NOT NULL,
+    course VARCHAR(50) NOT NULL
+);
+
+-- 4. Create Courses Table
+CREATE TABLE courses (
+    id INT(11) AUTO_INCREMENT PRIMARY KEY,
+    course_name VARCHAR(50) NOT NULL
+);
+
+-- 5. Insert Sample Data into Courses
+INSERT INTO courses (course_name) VALUES 
+('Computer Science'),
+('Information Technology'),
+('Electronics'),
+('Mechanical Engineering'),
+('Civil Engineering'),
+('Business Administration');
+
+-- Recent Modifications Made:
+-- ALTER TABLE students MODIFY name VARCHAR(50);
+-- ALTER TABLE students MODIFY email VARCHAR(50);
+-- ALTER TABLE courses MODIFY course_name VARCHAR(50);
